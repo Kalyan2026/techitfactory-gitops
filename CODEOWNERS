@@ -1,0 +1,8 @@
+# Platform team owns platform apps
+apps/platform/ @YOUR_GITHUB_ORG/platform-team
+
+# App team can update service releases
+apps/services/ @YOUR_GITHUB_ORG/app-team
+
+# Prod requires additional review
+environments/prod/ @YOUR_GITHUB_ORG/platform-team @YOUR_GITHUB_ORG/leads
